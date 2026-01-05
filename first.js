@@ -6,3 +6,4 @@ const account=230;
 function updateBalance(){
     balance+=30;
 }
+console.log("name:" + name);
