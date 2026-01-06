@@ -1,5 +1,5 @@
 const name = "deepanshu";
-age =20;
+const age =90;
 const balance = 100.50;
 
 const account=230;
@@ -9,3 +9,4 @@ function showBalance(){
 }
 showBalance(10);
 console.log("account:" + account);
+showname();
