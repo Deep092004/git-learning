@@ -4,3 +4,7 @@ const balance = 100.50;
 
 const account=230;
 console.log("name:" + name);
+function showBalance(){
+    console.log("balance:" + balance);
+}
+showBalance();
