@@ -8,3 +8,4 @@ function showBalance(){
     console.log("balance:" + balance);
 }
 showBalance();
+showname();
