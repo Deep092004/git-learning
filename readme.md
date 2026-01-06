@@ -78,7 +78,12 @@ git revert hascode
 <!-- change the revert -->
 show detail ---
 use git log --oneline 
-<!-- how to merge and create a clone of code >
+<!-- how to merge and create a clone of code-->
+# create clone 
+--> git checkout -b branchname
+# switched to master branch 
+--> git checkout master 
+# merge the both code in one code 
 
 
 

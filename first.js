@@ -7,4 +7,5 @@ console.log("name:" + name);
 function showBalance(){
     console.log("balance:" + balance);
 }
-showBalance();
+showBalance(10);
+console.log("account:" + account);
