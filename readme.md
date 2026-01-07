@@ -80,10 +80,11 @@ show detail ---
 use git log --oneline 
 <!-- how to merge and create a clone of code-->
 # create clone 
---> git checkout -b branchname
+--> git checkout -b branch-name
 # switched to master branch 
 --> git checkout master 
 # merge the both code in one code 
+--> git merge branch-name
 
 
 
