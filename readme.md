@@ -85,6 +85,11 @@ use git log --oneline
 --> git checkout master 
 # merge the both code in one code 
 --> git merge branch-name
+# rebase
+ rebase m hum log master m clone brances ko add kr dete h linear seqence m 
+command - git rebase branch name
+then hum error control krege 
+
 
 
 
